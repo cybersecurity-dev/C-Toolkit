@@ -25,6 +25,13 @@
 - [Contributing](#contributing)
 - [Contributors](#contributors)
 
+## Implementation of the C standard Library (libc)
+
+### Linux
+* [musl libc](https://musl.libc.org/) - [musl](https://wikipedia.org/wiki/Musl) is an implementation of the C standard library built on top of the Linux system call API, including interfaces defined in the base language standard, POSIX, and widely agreed-upon extensions. musl is lightweight, fast, simple, free, and strives to be correct in the sense of standards-conformance and safety.
+
+* [The GNU C Library](https://www.gnu.org/software/libc/) - [glibc](https://wikipedia.org/wiki/Glibc) provides the core libraries for the GNU system and GNU/Linux systems, as well as many other systems that use Linux as the kernel. These libraries provide critical APIs including ISO C11, POSIX.1-2008, BSD, OS-specific APIs and more.
+
 ##
 
 ### My Awesome Lists
