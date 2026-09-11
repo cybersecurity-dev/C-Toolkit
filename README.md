@@ -10,16 +10,58 @@
 </div>
 
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)]()
-[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)]()
+[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/cprogramming/new/)
 
 <p align="center">
     <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
     &nbsp;
-    <a href="https://www.youtube.com/@CyberThreatDefence"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
+    <a href="https://www.youtube.com/@CyberThreatDefense"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
     &nbsp;
     <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
 </p>
+
+```mermaid
+mindmap
+  root((C Development Toolkit))
+
+    Language
+      C17
+      C23
+      Standard Library
+      POSIX
+
+    Build
+      GCC
+      Clang
+      Make
+      CMake
+
+    Debugging
+      GDB
+      Valgrind
+      strace
+      ltrace
+
+    Testing
+      Unit Tests
+      Integration Tests
+      CTest
+
+    Static Analysis
+      cppcheck
+      clang-tidy
+      Sanitizers
+
+    Version Control
+      Git
+      GitHub
+      GitLab
+
+    Documentation
+      Doxygen
+      Markdown
+```
 
 ## 📖 Contents
 - [My Awesome Lists](#my-awesome-lists)
