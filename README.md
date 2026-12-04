@@ -7,7 +7,7 @@
 
 ```mermaid
 mindmap
-  root((C Development Toolkit))
+  root((C<br/>Development<br/>Toolkit))
 
     Language
       C17
